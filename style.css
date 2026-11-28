@@ -1,0 +1,40 @@
+
+body{
+    font-family: Arial;
+    background-color: lightpink;
+    text-align: center;
+}
+
+h1{
+    color: purple;
+}
+
+input{
+    padding: 10px;
+    width: 200px;
+}
+
+button{
+    padding: 10px;
+    background-color: purple;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+}
+
+ul{
+    padding: 0;
+}
+
+li{
+    background-color: white;
+    margin: 10px auto;
+    padding: 10px;
+    width: 350px;
+    list-style: none;
+}
+
+.delete{
+    background-color: red;
+}
